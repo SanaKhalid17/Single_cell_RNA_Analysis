@@ -1,6 +1,6 @@
 # Methods
 
-**Author:** Uzair Malik | MS Bioinformatics, NUST  
+**Author:** Sana Khalid
 **Analysis Tool:** Scanpy v1.9+ | Python 3.10+
 
 ---
